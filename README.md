@@ -2,7 +2,7 @@
 Exploring the structure of Hindustani ragas using probabilistic models, particularly Markov chains, to generate new raga compositions.
 
 # 🎶 Probability with Indian Classical Raga
-### By Mim Dey & Zara Raza
+### By Mim D. & Zara R.
 
 ## 📌 Project Objective
 To explore the structure of Hindustani ragas using probabilistic models, particularly Markov chains, to generate new raga compositions.
